@@ -9,8 +9,7 @@ dependencies {
 
 multiloader {
     mixins {
-        mixin("EntityMixin")
-        clientMixin("ScreenEffectRendererMixin")
-        clientMixin("FlameFeatureRendererMixin")
+        mixin("BlockStateBaseMixin", "FluidStateMixin")
+        clientMixin("FlameFeatureRendererMixin", "ScreenEffectRendererMixin")
     }
 }
